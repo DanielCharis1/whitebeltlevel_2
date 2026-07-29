@@ -5,8 +5,8 @@ A production-grade, full-stack Stellar Testnet dApp utilizing decentralized WebA
 ---
 
 ## 🚀 Live Implementation Profiles
-- **Developer Profile:** Jerome Onoja ([@jerryidoko](https://github.com/jerryidoko))
-- **Repository Track:** `stellar-yellow-belt-poll`
+- **Developer Profile:** Charis Daniels ([@Danielcharis1](https://github.com/DanielCharis1))
+- **Repository Track:** `whitebeltlevel_2`
 - **Target Network Environment:** Stellar Testnet
 
 ### 🔗 Deployed Smart Contract Infrastructure
@@ -42,8 +42,8 @@ A production-grade, full-stack Stellar Testnet dApp utilizing decentralized WebA
 
 1. **Clone & Target Workspace:**
 ```bash
-   git clone https://github.com/jerryidoko/stellar-yellow-belt-poll.git
-   cd stellar-yellow-belt-poll
+   git clone https://github.com/DanielCharis1/whitebeltlevel_2.git
+   cd whitebeltlevel_2
 ```
 
 2. **Install Dependencies:**
